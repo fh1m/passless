@@ -178,3 +178,8 @@ the enrollment boundary remains unresolved.
 - **Named Cloudflare tunnel:** use a stable hostname for cross-device passkey reuse
 
 See `DEPLOYMENT.md` for step-by-step setup.
+
+
+## Licence
+
+[MIT](LICENSE). It's coursework, so please don't put it in front of real people without closing the hole this page tells you about.
