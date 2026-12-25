@@ -10,7 +10,7 @@ secret never leaves one device.”
 
 ## Status and limits
 
-At the reviewed application snapshot [`f29f73d`](https://github.com/fh1m/passless/tree/f29f73d5a56045c839d26abff66a5ecdb4dc52c8),
+At the reviewed application snapshot [`bcd4519`](https://github.com/fh1m/passless/tree/bcd45191085055d73bab2b7687a1ed7dd847d69d),
 additional credential enrollment does not adequately establish ownership of an
 existing account. A valid WebAuthn registration is not, by itself, permission
 to add a credential to that account. **This is coursework, not a production
